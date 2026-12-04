@@ -48,7 +48,7 @@ jobs:
 
       # Run tests (don't fail pipeline)
       - name: Run Playwright tests
-        run: npx playwright test inbuilt.spec.ts
+        run: npx playwright test class1.spec.ts
       # Install Allure CLI (official)
       - name: Install Allure CLI
         run: npm install -g allure-commandline
